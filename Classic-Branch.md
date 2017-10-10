@@ -9,4 +9,4 @@ For users of DocX that do not wish to switch to the new Master branch, we have c
 * The examples are all different
 * There is no UnitTests section in the new Master branch
 * There is no iOS section in the new Master branch
-* There is documentation for the code in the new Master branch. The 'Classic' branch had no documentation.
+* There is documentation for the code in the new Master branch.
