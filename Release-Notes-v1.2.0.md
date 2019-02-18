@@ -9,12 +9,12 @@ _Released June 27, 2018._
 * In DocX, inserting a document in an empty document will no longer remove listItems numbering.
 * In Footer, the new "Images" property will now be available to get a list of images in the footer.
 * In Paragraph, removing text that starts with a tab will no longer throw an exception.
-* In Paragraph, a hyperlink can now be added with an anchor to point to a document’s bookmark.
+* In Paragraph, a hyperlink can now be added with an anchor to point to a document's bookmark.
 * In Paragraph, the new method InsertTabStopPosition will now be available to position the tabs.
 * In Paragraph, shading is now supported for specific text or a whole paragraph.
 * In Paragraph, removing text with track changes will no longer cause a crash.
 * In Paragraph, when adding an indentation hanging, the first line of text will no longer be offset to the left. Instead, the lines of text following the first line will be offset to the right.
-* In Paragraph, the InsertHorizontalLine method now has a “position” parameter, to draw a line on the top or at the bottom of the paragraph.
+* In Paragraph, the InsertHorizontalLine method now has a "position" parameter, to draw a line on the top or at the bottom of the paragraph.
 * In Paragraph, the IndentationFirstLine and IndentationAfter properties will now return the correct values.
 * In Paragraph, inserting text with tracking changes will now correctly integrate the new text.
 * In Paragraph, adding a list before or after the paragraph will now be possible with the new InsertListBeforeSelf and InsertListAfterSelf methods.
@@ -30,7 +30,7 @@ _Released to registered users of the Plus Edition on September 12, 2017._
 * In Container, the Paragraphs properties will no longer include the fallback elements.
 * In Formatting, half point font sizes are now supported.
 * In Paragraph, a border can now be added to a simple text.
-* In Paragraph, a default line spacing or indentation defined on the document will now be used when the paragraph doesn’t specify those values.
+* In Paragraph, a default line spacing or indentation defined on the document will now be used when the paragraph doesn't specify those values.
 * In Paragraph, adding a bookmark with the same name as a previously deleted bookmark will no longer cause an exception.
 * In Paragraph, calling the InsertText or RemoveText methods will now update the active runs.
 * In Paragraph, the LineSpacing property will now correctly update the spacing between lines of text.
@@ -47,11 +47,11 @@ _Released to registered users of the Plus Edition on January 15, 2018._
 
 * In Document, adding an image from a stream will no longer throw an exception when the stream is not positioned at the beginning.
 * In Document, inserting a chart by setting its width and height is now supported.
-* In Document, the new PageBackground property can now be set to customize the background color of all the document’s pages.
+* In Document, the new PageBackground property can now be set to customize the background color of all the document's pages.
 * In Document, the new PageBorders property can now be set to display up to 4 different borders in a document page.
 * In Paragraph, setting an alignment and then calling InsertPicture() with no index will no longer reset the alignment to left.
 * In Paragraph, the AppendPageNumber and AppendPageCount methods will now return the paragraph, in order to let users continue adding actions on the paragraph.
-* In Paragraph, the LineSpacingBefore will no longer be added to the preceding paragraph’s LineSpacingAfter, when those values are identical.
+* In Paragraph, the LineSpacingBefore will no longer be added to the preceding paragraph's LineSpacingAfter, when those values are identical.
 * In Paragraph, the MagicText property will no longer read the Xml at each call. Instead, the saved data will be used to improve the performance.
 * In Paragraph, replacing a text without specifying a formatting will now replace all occurrences of that text.
 * In Picture, new properties are now available to use different text wrappings (Square, TopBottom, Through, Tight, BehindText, InFrontOfText), horizontal and vertical alignments, offsets, and distances from text.
@@ -59,7 +59,7 @@ _Released to registered users of the Plus Edition on January 15, 2018._
 * In PDF Converter, page background and page borders will now be converted from Word to PDF.
 * In PDF Converter, the conversion of Tables from Word to PDF has been improved.
 * In PDF Converter, converting a document from Word to PDF will now correctly apply the first line indent for single word paragraphs.
-* In PDF Converter, the lines’ height will now be calculated by using the font’s LineSpacing.
+* In PDF Converter, the lines' height will now be calculated by using the font's LineSpacing.
 * In PDF Converter, converting tables and pictures from Word to PDF will no longer cause a crash.
 * In PDF Converter, footers will now be displayed at the correct Y position in the resulting PDF file.
 * In PDF Converter, images inserted in headers or footers will now be converted to PDF.
@@ -71,14 +71,14 @@ _Released to registered users of the Plus Edition on April 12, 2018._
 
 **22 bug fixes and improvements**
 
-* In Document, accessing Bookmarks multiple times no longer decreases the application’s performance.
+* In Document, accessing Bookmarks multiple times no longer decreases the application's performance.
 * In Table, modifying the TableLook, or any property of TableLook, will now correctly update the table.
-* In Table, using CustomTableDesignName now correctly adjusts the table’s custom style.
-* In PDF Conversion, tables with a set preferred Width will no longer have cells wider than the table’s width.
+* In Table, using CustomTableDesignName now correctly adjusts the table's custom style.
+* In PDF Conversion, tables with a set preferred Width will no longer have cells wider than the table's width.
 * In PDF Conversion, tables now work correctly when the columnWidths value is not specified.
 * In PDF Conversion, the conversion will no longer crash when the document includes wrapped images and lists.
 * In PDF Conversion, lists no longer throw a null reference exception when _numbering data is empty.
-* In PDF Conversion, tables with an “auto” background are now supported.
+* In PDF Conversion, tables with an "auto" background are now supported.
 * In PDF Conversion, exceptions related to adding duplicate attributes are no longer thrown.
 * In PDF Conversion, paragraphs containing wrapped images and a first line offset are now converted to PDF without text overlapping the images.
 * In PDF Conversion, images in header/footer are now correctly displayed. In addition, the header height is now adjusted to its images when converting the rest of the page into PDF.
@@ -89,10 +89,10 @@ _Released to registered users of the Plus Edition on April 12, 2018._
 * In PDF Conversion, doing a second conversion on a single docx file containing listItems now correctly displays the listItems bullets/numbers.
 * In PDF Conversion, page breaks in the middle of paragraphs are now correctly displayed as paragraph spacings.
 * In PDF Conversion, line breaks are now supported.
-* In PDF Conversion, no longer displays an empty page when a paragraph with a “page break” is followed by a paragraph with a “pagebreakBefore” attribute.
+* In PDF Conversion, no longer displays an empty page when a paragraph with a "page break" is followed by a paragraph with a "pagebreakBefore" attribute.
 * In PDF Conversion, when the text is larger than the current tabStopPosition, the next tabStopPosition is now used.
 * In PDF Conversion, using the standard tab to align text now correctly aligns the text in the PDF.
-* In PDF Conversion, when a font is set for text inside a table cell, using a style on the table will no longer overwrite the cell’s font set.
+* In PDF Conversion, when a font is set for text inside a table cell, using a style on the table will no longer overwrite the cell's font set.
 * In PDF Conversion, page Background and page Borders of pages containing a background color and/or page borders along with wrapped images are now correctly displayed.
 * In PDF Conversion, paragraph images not included in a run are now converted to PDF.
 * In PDF Conversion, using underline for the last word of a paragraph now correctly underlines this last word.
@@ -104,7 +104,7 @@ _Released to registered users of the Plus Edition on June 18, 2018._
 
 **71 bug fixes and improvements**
 
-* In Bookmark, the SetText method will now replace the text by managing all the paragraph’s runs.
+* In Bookmark, the SetText method will now replace the text by managing all the paragraph's runs.
 * In Document, creating a docx document when the Windows settings decimal separator is not a dot will now be supported.
 * In Document, loading a string URL document will now be supported.
 * In Document, management of individual headers and footers will now be possible per section. Therefore, it will now be possible to replace text in the headers and footers of different sections individually.
@@ -114,14 +114,14 @@ _Released to registered users of the Plus Edition on June 18, 2018._
 * In Paragraph, adding a list before or after the paragraph will now be possible with the new InsertListBeforeSelf and InsertListAfterSelf methods.
 * In Paragraph, fixed the typo in the name of the CurrentCulture property (previously named CurentCulture).
 * In Paragraph, setting the Kerning or PercentageScale properties will no longer throw exceptions.
-* In Paragraph, the new Charts property will now be available to obtain the charts associated with a paragraph. It will also be possible to modify the values or categories of this chart’s series through new properties.
+* In Paragraph, the new Charts property will now be available to obtain the charts associated with a paragraph. It will also be possible to modify the values or categories of this chart's series through new properties.
 * In Paragraph, using an unknown language type will no longer throw an exception.
 * In Paragraph, using UnderlineColor or UnderlineStyle after inserting a string, and using AppendPicture, will now underline the string and the picture.
 * In Paragraph, when a default LineRule is set in the default parameter of a document, it will now be taken into account.
 * In Section, setting the page orientation individually for the different sections will now be supported.
 * In Section, the following properties can now be set to configure each section of the Document: Headers, Footers, DifferentFirstPage, MarginTop, MarginBottom, MarginLeft, MarginRight, MarginHeader, MarginFooter, MirrorMargins, PageWidth, PageHeight, PageBorders, PageLayout.
 * In Section, the SectionBreakType property will now correctly get/set the Xml and therefore contain the desired value.
-* In Table, the default design layout ‘TableGrid’ will now be added upon creation.
+* In Table, the default design layout 'TableGrid' will now be added upon creation.
 * In Table, the InsertColumn method will now support inserting a column at index 0.
 * In Table, using the SetTableCellMargin method will now add the desired cell margin even when a table style is used.
 * In Xceed.Pdf, many classes and properties are now internal.
@@ -131,7 +131,7 @@ _Released to registered users of the Plus Edition on June 18, 2018._
 * In PDF conversion, cell margins will now be correctly converted to PDF.
 * In PDF Conversion, converting all Sections of a document will now be supported.
 * In PDF conversion, custom margins in the document will now be converted to PDF.
-* In PDF Conversion, documents with a custom Default Paragraph Name will now use this default paragraph’s properties when converting.
+* In PDF Conversion, documents with a custom Default Paragraph Name will now use this default paragraph's properties when converting.
 * In PDF Conversion, horizontal and vertical banding will now be applied to all rows/columns in a table when specified.
 * In PDF Conversion, images contained in Tables of Headers or Footers will now be converted to PDF.
 * In PDF Conversion, lines composed of images and no text will now always be converted to PDF.
@@ -143,24 +143,24 @@ _Released to registered users of the Plus Edition on June 18, 2018._
 * In PDF Conversion, lists with no start value will no longer throw an exception.
 * In PDF Conversion, merged cells will now look merged in PDF.
 * In PDF Conversion, no more empty pages will be produced when paragraphs should be kept together and page breaks are used.
-* In PDF Conversion, paragraphs with a style containing hanging indentation will now be ignored when the paragraph’s first line indentation is defined.
-* In PDF conversion, paragraphs with ‘nil’ borders will no longer throw asserts.
+* In PDF Conversion, paragraphs with a style containing hanging indentation will now be ignored when the paragraph's first line indentation is defined.
+* In PDF conversion, paragraphs with 'nil' borders will no longer throw asserts.
 * In PDF Conversion, paragraphs with tables will now always use their LineSpacingAfter property to manage the spacing between the paragraph and its following tables.
-* In PDF Conversion, pictures using the ‘pict’ format in OOXML will now be converted to PDF.
+* In PDF Conversion, pictures using the 'pict' format in OOXML will now be converted to PDF.
 * In PDF Conversion, repeating the same image multiple times in a document will no longer cause an OutOfMemory exception. In addition, it will no longer increase the output document size.
-* In PDF Conversion, section breaks of type ‘continuous’ will no longer add a new page.
+* In PDF Conversion, section breaks of type 'continuous' will no longer add a new page.
 * In PDF Conversion, setting a font color for a table cell will now apply the correct color in PDF.
 * In PDF conversion, table cells containing multi-line text will no longer overlap.
 * In PDF Conversion, tables containing cells with more than 1 Pdf.Layout.Text.Text will now correctly split on 2 pages when needed.
 * In PDF Conversion, tables containing preferred width along with defined columns width will now have their cells correctly aligned.
-* In PDF conversion, tables included in a table’s cell will now be converted to PDF.
+* In PDF conversion, tables included in a table's cell will now be converted to PDF.
 * In PDF Conversion, tables included in headers or footers will now be converted to PDF.
-* In PDF Conversion, tables with fixed row heights will now clip their cell’s contents to fit in the available space.
+* In PDF Conversion, tables with fixed row heights will now clip their cell's contents to fit in the available space.
 * In PDF conversion, tables with shading will now be supported.
-* In PDF Conversion, tables with the AutoFit property set to ‘Contents’ will now have the correct width.
-* In PDF Conversion, text formatting with options set to “0” will no longer apply. This is valid for hidden, italic, bold, strike, double-strike, caps and small caps formatting.
+* In PDF Conversion, tables with the AutoFit property set to 'Contents' will now have the correct width.
+* In PDF Conversion, text formatting with options set to "0" will no longer apply. This is valid for hidden, italic, bold, strike, double-strike, caps and small caps formatting.
 * In PDF conversion, the borders of adjoining paragraphs with different border properties will now be displayed correctly.
-* In PDF conversion, the ConvertToPdf method will now also accept an ‘outputStream’ parameter, to save the resulting PDF file into a stream.
+* In PDF conversion, the ConvertToPdf method will now also accept an 'outputStream' parameter, to save the resulting PDF file into a stream.
 * In PDF Conversion, the first page header will no longer be displayed when the DifferentFirstPage property is true and there is no specific header for the first page.
 * In PDF conversion, the resulting PDF will now display the correct page numbers in a table of content.
 * In PDF Conversion, the total page number will now be correctly converted to PDF.
@@ -172,7 +172,7 @@ _Released to registered users of the Plus Edition on June 18, 2018._
 * In PDF Conversion, when more than 1 section is defined in the body of the document, the resulting PDF document will now combine them.
 * In PDF Conversion, when paragraphs are kept together, some of them contain tables and there is not enough space to draw all of them on the current PDF page. A new PDF page will now be added, but only when the current one is filled.
 * In PDF Conversion, when table column widths are defined, the resulting table in the PDF document will now be built based on these column widths.
-* In PDF Conversion, when TabStopPositions contains a ‘clear’ value, the corresponding tab will now be ignored, resulting in better text positioning.
+* In PDF Conversion, when TabStopPositions contains a 'clear' value, the corresponding tab will now be ignored, resulting in better text positioning.
 * In PDF Conversion, wrapping footers will now always fit on the same PDF page.
 
 ## v1.6.0 Plus Edition
@@ -186,21 +186,21 @@ _Released to registered users of the Plus Edition on January 28, 2019._
 * In Bookmark, the new Remove method is now available to remove a bookmark from a document.
 * In Container and Paragraph, the new ReplaceTextWithObject methods now make it easy to replace a string with an image, a hyperlink or a table.
 * In DocX, the ConvertToPdf method no longer returns a Pdf document.
-* In DocX, the saved document now always has the extension “docx” or “doc”.
+* In DocX, the saved document now always has the extension "docx" or "doc".
 * In Document, adding a core property no longer removes the created headers/footers in the saved document.
 * In Document, calling the InsertDocument method to join 2 documents now manages the documents sections. This result in a final document composed of 2 sections, one for each document.
 * In Document, Paragraph and Container, new properties and methods are now available to create or get Shapes (only rectangles for now) and TextBoxes.
-* In Document, replacing text containing ‘tab’ characters now correctly replaces the text.
+* In Document, replacing text containing 'tab' characters now correctly replaces the text.
 * In Document, the Bookmarks property now includes the bookmarks from the headers and footers.
 * In Document, the new UpdateTableOfContents method is now available to force an update of the Table of contents when document headings have changed.
 * In Hyperlink, the Uri property now shows the correct value when the Hyperlink is inserted in a paragraph at index 0.
 * In Paragraph, adding a bookmark now correctly sets a distinct bookmark id.
 * In Paragraph, equations can now be aligned to the left or right.
-* In Paragraph, inserting a table imported from another document now correctly imports the table’s pictures.
+* In Paragraph, inserting a table imported from another document now correctly imports the table's pictures.
 * In Paragraph, loading a document, adding a paragraph with a specific Heading style to it and saving it, now saves the document with the paragraph in the correct heading style.
 * In Paragraph, the Bold and Italic methods can now also be used to remove a bold or italic text.
 * In Paragraph, the InsertHorizontalLine method is now obsolete and has been replaced by a new InsertHorizontalLine method with different parameters. This prevents an issue with creating incorrectly formatted lines.
-* In Paragraph, the IsListItem property now returns false when a paragraph’s numId is equal to 0.
+* In Paragraph, the IsListItem property now returns false when a paragraph's numId is equal to 0.
 * In Paragraph, the IsListItem property now returns true when a paragraph has a style (or a basedOn style) which contains a numId different from 0.
 * In Paragraph, the new ClearBookmarks method can be used to remove all the bookmarks from a paragraph.
 * In Paragraph, the new GetListItemNumber method now returns the numeric value of this paragraph when the paragraph is a ListItem.
@@ -215,7 +215,7 @@ _Released to registered users of the Plus Edition on January 28, 2019._
 * In PDF Conversion, a document starting with a table no longer repeats the table on each PDF page.
 * In PDF Conversion, a line composed of a wrapped image/shape and an InLineWithText image/shape now correctly sets the line height.
 * In PDF Conversion, a paragraph containing a page break and a table now converts the table to PDF.
-* In PDF Conversion, a paragraph containing a pageBreakBefore no longer adds a new page if it’s already on the top of a new page.
+* In PDF Conversion, a paragraph containing a pageBreakBefore no longer adds a new page if it's already on the top of a new page.
 * In PDF Conversion, a paragraph following a table now always uses its LineSpacingBefore property.
 * In PDF Conversion, a wrapped shape/image/table near the footer no longer adds a new page in PDF (when fitting in current page).
 * In PDF Conversion, absolute tabs are now converted to PDF.
@@ -229,23 +229,23 @@ _Released to registered users of the Plus Edition on January 28, 2019._
 * In PDF Conversion, ListItems in Tables now display the correct numeric values.
 * In PDF Conversion, ListItems now show their bullet when the paragraph uses a hanging value.
 * In PDF Conversion, ListItem numbers now correctly increment when there are more than 2 levels of ListItems.
-* In PDF Conversion, page breaks in between ‘keepWithNext’ paragraphs now correctly adds the new page in PDF.
+* In PDF Conversion, page breaks in between 'keepWithNext' paragraphs now correctly adds the new page in PDF.
 * In PDF Conversion, pages containing wrapped objects no longer display incorrect numeric values for ListItems.
-* In PDF Conversion, paragraphs that define tabStopPositions now include their style’s tabStopPositions.
+* In PDF Conversion, paragraphs that define tabStopPositions now include their style's tabStopPositions.
 * In PDF Conversion, pictures contained in a Hyperlink, which is contained in a paragraph, are now converted to PDF.
 * In PDF Conversion, sections now start page numbering at their start page number, or continue numbering from the previous section.
 * In PDF Conversion, Shapes (rectangles and lines) and TextBoxes are now converted to PDF.
-* In PDF Conversion, splitting a table’s cell on 2 pages now correctly displays the remaining cell content on the second page.
-* In PDF Conversion, tables splitting on 2 pages now correctly display the last row’s content on the first page.
+* In PDF Conversion, splitting a table's cell on 2 pages now correctly displays the remaining cell content on the second page.
+* In PDF Conversion, tables splitting on 2 pages now correctly display the last row's content on the first page.
 * In PDF Conversion, tables that start a new section are now converted to PDF.
 * In PDF Conversion, tables with less columns in the first row no longer cause a crash when converted to PDF.
 * In PDF Conversion, text in vertically merged cells now correctly aligns relative to top, middle or bottom.
 * In PDF Conversion, the docx document properties now appears in the converted PDF document.
 * In PDF Conversion, the highlight color is now removed when an endOfLine character is converted.
 * In PDF Conversion, the lastRenderedPageBreak are no longer considered. This prevents from adding blank pages in PDF document.
-* In PDF Conversion, the resulting PDF document no longer adds a new page when the current page ends with an endOfLine character that won’t fit in the current page.
-* In PDF Conversion, the tab distance between the ListItem’s numeric value and text is now normalized.
+* In PDF Conversion, the resulting PDF document no longer adds a new page when the current page ends with an endOfLine character that won't fit in the current page.
+* In PDF Conversion, the tab distance between the ListItem's numeric value and text is now normalized.
 * In PDF Conversion, the z order of pictures and shapes is now respected in the converted PDF document.
 * In PDF Conversion, using many tabStops with long text now correctly displays text with tabs in PDF.
-* In PDF Conversion, when a page ends with a wrapped object, the following page now correctly displays all the paragraph’s lines.
+* In PDF Conversion, when a page ends with a wrapped object, the following page now correctly displays all the paragraph's lines.
 * In PDF Conversion, wrapped images/shapes/tables are now always displayed on the same page as their associated paragraph.
