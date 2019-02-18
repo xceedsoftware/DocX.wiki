@@ -19,7 +19,7 @@ _Released June 27, 2018._
 * In Paragraph, inserting text with tracking changes will now correctly integrate the new text.
 * In Paragraph, adding a list before or after the paragraph will now be possible with the new InsertListBeforeSelf and InsertListAfterSelf methods.
 
-## v1.3.0 Plus Edition
+## <a id="Plus130"></a>v1.3.0 Plus Edition
 
 _Released to registered users of the Plus Edition on September 12, 2017._
 
@@ -39,7 +39,7 @@ _Released to registered users of the Plus Edition on September 12, 2017._
 * In Picture, the new HeightInches and WidthInches properties can now be used to get/set the image size in inches.
 * In Table, Cell will now default to a Top vertical alignment.
 
-## v1.4.0 Plus Edition
+## <a id="Plus140"></a>v1.4.0 Plus Edition
 
 _Released to registered users of the Plus Edition on January 15, 2018._
 
@@ -65,7 +65,7 @@ _Released to registered users of the Plus Edition on January 15, 2018._
 * In PDF Converter, images inserted in headers or footers will now be converted to PDF.
 * The cropping of images will now be supported with the new Cropping property in the Picture class. The conversion to PDF will also manage the cropping.
 
-## v1.4.1 Plus Edition
+## <a id="Plus141"></a>v1.4.1 Plus Edition
 
 _Released to registered users of the Plus Edition on April 12, 2018._
 
@@ -98,7 +98,7 @@ _Released to registered users of the Plus Edition on April 12, 2018._
 * In PDF Conversion, using underline for the last word of a paragraph now correctly underlines this last word.
 * In PDF Conversion, the conversion from Word to PDF is now completed much faster.
 
-## v1.5.0 Plus Edition
+## <a id="Plus150"></a>v1.5.0 Plus Edition
 
 _Released to registered users of the Plus Edition on June 18, 2018._
 
@@ -175,7 +175,7 @@ _Released to registered users of the Plus Edition on June 18, 2018._
 * In PDF Conversion, when TabStopPositions contains a 'clear' value, the corresponding tab will now be ignored, resulting in better text positioning.
 * In PDF Conversion, wrapping footers will now always fit on the same PDF page.
 
-## v1.6.0 Plus Edition
+## <a id="Plus160"></a>v1.6.0 Plus Edition
 
 _Released to registered users of the Plus Edition on January 28, 2019._
 
