@@ -19,7 +19,7 @@ _Released February 21, 2019._
 
 ## <a id="Plus130"></a>v1.3.0 Xceed Words for .NET Edition
 
-_Released to registered users of the Plus Edition on Sept 12, 2017._
+_Released to registered users of Xceed Words for .NET Edition on Sept 12, 2017._
 
 **13 improvements and bug fixes**
 
