@@ -21,8 +21,7 @@ _Released August 11, 20223._
 
 _Released to registered users of Xceed Words for .NET Edition on April 3rd 2023._
 
-**The ReplaceText methods now offers more flexibility by adding a new configuration option parameter.
-Added 19 new improvements to the PDF Conversion.
+**Added 19 new improvements to the PDF Conversion.
 Altogether, 31 bug fixes and improvements were added to this version.**
 
 * The "Arithmetic operation resulted in an overflow" exception is no longer thrown when inserting Pictures under Linux-like environments.
