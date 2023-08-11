@@ -585,7 +585,7 @@ _Released to registered users of the Plus Edition on October 5, 2022._
 * In PDF Conversion, Tables with a null TableLook no longer throw a NullRefException when they are converted to PDF.
 * In PDF Conversion, OutOfRange exceptions are no longer thrown when the Document that is converted contains no Section.
 
-## <a id="Plus240"></a>v2.4.0 Plus Edition
+## <a id="Plus240"></a>v2.5.0 Plus Edition
 
 _Released to registered users of the Plus Edition on April 3, 2023._
 
@@ -602,7 +602,6 @@ _Released to registered users of the Plus Edition on April 3, 2023._
 * In Paragraph, the value of the StartIndex and EndIndex properties are now calculated only when needed, thus allowing faster modifications of the Paragraph.
 * In Paragraph, inserting a new paragraph before or after the current paragraph will not return the same paragraph anymore, but will now return a new paragraph instead.
 * In Table, the Table’s width is now correctly calculated when the value of AutoFit is set to Contents and/or Window.
-
 * In PDF Conversion, the conversion to PDF process is now improved for Documents containing multiple Tables.
 * In PDF Conversion, Tables are now drawn after the PageBreak when a Paragraph contain both elements.
 * In PDF Conversion, converting a Header or Footer bereft of content no longer triggers an exception of the InvalidOperationException type.
