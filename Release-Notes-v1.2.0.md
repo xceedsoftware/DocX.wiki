@@ -585,7 +585,7 @@ _Released to registered users of the Plus Edition on October 5, 2022._
 * In PDF Conversion, Tables with a null TableLook no longer throw a NullRefException when they are converted to PDF.
 * In PDF Conversion, OutOfRange exceptions are no longer thrown when the Document that is converted contains no Section.
 
-## <a id="Plus240"></a>v2.5.0 Plus Edition
+## <a id="Plus250"></a>v2.5.0 Plus Edition
 
 _Released to registered users of the Plus Edition on April 3, 2023._
 
