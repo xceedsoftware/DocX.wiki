@@ -21,6 +21,7 @@ _Released January 22, 2024._
 
 
 We hope you love this release and decide to support the project by getting a license to Xceed Words for .NET.
+
 -- Xceed Team
 
 -----
