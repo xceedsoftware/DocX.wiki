@@ -649,3 +649,27 @@ _Released to registered users of the Plus Edition on October 23, 2023._
 * In PDF Conversion, setting a negative Spacing value before or after a Paragraph no longer reduces line spacing.
 * In PDF Conversion, when working with a Table, any Row that has the tag tblHeader with its value set to 0 is no longer seen as a Header Row. Instead, this kind of Row will now be flagged as a normal Row during the PDF Conversion, which will prevent a StackOverflow exception when that Table needs to be split on multiple pages.
 * In PDF Conversion, converting a Table no longer raises an InputString was not in correct Format exception when the application has a non-English setting.
+
+## <a id="Plus301"></a>v3.0.1 Plus Edition
+
+_Released to registered users of the Plus Edition on March 4, 2024._
+
+**17 bug fixes and improvements**
+
+* All the assemblies which used to contain NET5 in their name no longer do so. They are now named in the same way as their NET Framework equivalent, but are put into their own folder. The use of generic names is a decision that was made in order to avoid having to rename files each time that Microsoft changes the NET technology; this means that these assemblies can be used with NET5 as well as all subsequent versions of the NET technology that Xceed will support.
+* Inserting a Paragraph using List.InsertParagraphAfterSelf() or List.InsertParagrpahBeforeSelf() no longer throws an "object reference not set to an instance of an object" exception.
+* In Document, trying to load a Document containing broken Hyperlinks will no longer throw exceptions.
+* Inserting a DocumentElement after a removed paragraph will now throw a Cannot insert before or after a removed paragraph. Message to indicate an invalid operation exception.
+* In Picture, Pictures will now correctly respect the alignment values set via their HorizontalAlignment and VerticalAlignment properties.
+* In Table, setting the IndentFromLeft property will no longer result in a corrupted document when that document is opened with Word 2007.
+* When inserting HTML content in a Document, non-inherited attributes will now be only applied to the elements they relate to.
+* When inserting HTML content into a Document, the unquoted attribute values found in the HTML source code will now be supported.
+* A Specified argument was out of the range exception is no longer thrown when HTML tables are inserted into a Document.
+* In PDF Conversion, a List starting with a number other than 1 will now start at that same number once the conversion is completed.
+* In PDF Conversion, ListItems using formatted numbers will now properly keep these numbers once the Document is converted into a PDF.
+* In PDF Conversion, ListItems using specific formatting in order to stylize their associated numbers will now properly retain that formatting once the Document is converted into PDF.
+* In PDF Conversion, Page Numbers that are written in Roman characters will now be transposed as such in the final PDF document.
+* In PDF Conversion, the default Font used by a converted Document will now be the default Font used by the Document before it was converted to PDF.
+* In PDF Conversion, StackOverflow exceptions will no longer occur when a Paragraph is split over 2 pages.
+* In PDF Conversion, the indentation of the current style is now kept during the conversion to PDF process when a Paragraph style inherits from another style.
+* In PDF Conversion, a StackOverflow exception will no longer be thrown during the conversion process when a Table needs to be split on many pages and contains many Paragraphs that must be kept together.
