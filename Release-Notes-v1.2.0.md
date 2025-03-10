@@ -673,3 +673,50 @@ _Released to registered users of the Plus Edition on March 4, 2024._
 * In PDF Conversion, StackOverflow exceptions will no longer occur when a Paragraph is split over 2 pages.
 * In PDF Conversion, the indentation of the current style is now kept during the conversion to PDF process when a Paragraph style inherits from another style.
 * In PDF Conversion, a StackOverflow exception will no longer be thrown during the conversion process when a Table needs to be split on many pages and contains many Paragraphs that must be kept together.
+
+## <a id="Plus400"></a>v4.0.0 Plus Edition
+
+_Released to registered users of the Plus Edition on February 3, 2025._
+
+**39 bug fixes and improvements**
+
+* Xceed Words for .NET now supports .NET9 
+* Xceed Words for .NET now supports non-Windows environments in a NET5+ context. Note that a new dll, named Xceed.DrawingUtils.NET.dll, is required to make this work & should replace System.Drawing or System.Drawing.Common when using Color, Point, RectangleF, Font & similar types. 
+The PDF conversion process now also works in non-Windows OS like Linux. When specific fonts are not installed, the DocX.ConvertToPdf() method can receive those fonts as parameters and use them for the conversion process.
+* In Document, a new method, called UpdateTrackChangesAuthor, can now be used to change the name of the author that is currently modifying the Document when changes are tracked in said Document.  
+* In Document, Custom Properties are now displayed properly when created with Xceed Words and converted to PDF using Apryse Webviewer. 
+* In Document, Container and Paragraph, replacing multiple strings with multiple strings or DocumentElements can now be done in a single method call with the help of the new MultipleStringReplaceTextOptions and MultipleObjectReplaceTextOptions classes. 
+* Four new methods have been added to format the DocumentElements created off parsed HTML tags.
+* In List, a new method, called InsertListItem(), can now be used to add formatted text at a specific level in a List’s given level.
+* Xceed Words for .NET now ensures precise spacing with improved whitespace cleaning during the HTML-to-Word conversion. 
+* The HTML-to-Word conversion process now supports hierarchical structures for “container” tags such as <div> tags with child elements.  
+* The HTML-to-Word conversion process now has expanded style compatibility with the inclusion of underline formatting via the <u> tag. 
+* The HTML-to-Word conversion process now displays anchor tags. 
+* In PDF Conversion, the total number of pages per section is now correctly counted during the conversion process. 
+* In PDF Conversion, Table of Contents containing Figure or Caption headings referencing texts located inside of Tables will now be able to update their page numbers properly. 
+* In PDF Conversion, incremental letters will now be used in the resulting PDF document when an alphabetical page count is used in the original Document. 
+* In PDF Conversion, Tables will now automatically update their Cells’ Height value so that it accommodates & displays all content properly. 
+* In PDF Conversion, justified paragraphs containing tabulations will now align correctly before and after said tabulations. 
+* In PDF Conversion, wrapped Tables that are located inside of another Table’s Cells are now correctly converted to PDF. 
+* In PDF Conversion, the bullet lists now use a known font to display the bullets when not in a Windows environment. 
+* In PDF Conversion, using multi-threading to convert multiple Documents to PDF no longer mixes the Documents’ Pictures. 
+* In PDF Conversion, setting a level 2 ListItem before setting ListItems corresponding to either level 0 or 1 no longer throws an IndexOutOfRangeException.
+* In PDF Conversion, Pictures located in a Fallback section of the ooxml document will no longer throw an invalid format exception. 
+* In Document, a new method, called RemoveText, can now be used to remove Text in between a starting tag and an ending tag, even when those tags are located in different paragraphs. 
+* In Document, users can now choose from a range of hashing algorithms to encrypt & secure their passwords. 
+* In Document, AES-based password encryption is now supported. 
+* In Document, the tables underlying a Paragraph are now also inserted when inserting said Paragraph.
+* In List, a new method, called InsertItem(), can now be used to insert a Paragraph at a specific index in a List’s given level.
+* In Paragraph, the Remove method now offers a new parameter that allows to decide if the Paragraph’s objects (Pictures, Tables& Charts) are kept or removed once that Paragraph is removed. 
+* In Paragraph, inserting text with the trackChanges parameter set to true no longer affects  performance when many insertions are done. 
+* In Table Row, a new method, called ReplacePicture(), can now be used to replace a specific Picture with a new one. 
+* Merging Documents using MergingOptions.Both will now rename the inserted Document’s styles only if they already exist in the target Document.
+* Lists numberings no longer break when merging Documents. 
+* Protected Documents that are using the Advanced Encryption Standard (AES) for password encryption will no longer trigger exceptions when said protection is removed or said Documents are saved. 
+* In Document, inserting a Paragraph which contains a Picture no longer results in a NullRefException when retrieving the paragraph.Pictures.Count. 
+* In Document, removing document protection or saving Documents that use passwords starting with “qwerty” will no longer throws an incorrect password exception. 
+* In Document, an Invalid Cast Exception no longer occurs when adding custom properties 
+* In Paragraph, appending or inserting a page number or a page count when using chain formatting will now update said number or count at the same time as the formatting. 
+* In Table, merging Cells now also merges their Borders.
+* In Table of Contents, the “h”, “o” & “c” switches (“\h”, “\o”, “\c”) are now respected, which means that hyperlinks, Heading styles, as well as “Figure” & “Table” will now also be properly respected.  
+* In Table of Contents, the Paragraphs that use the “Caption” style will now be considered as valid headers & will thus be added as items in the Table of Contents.
