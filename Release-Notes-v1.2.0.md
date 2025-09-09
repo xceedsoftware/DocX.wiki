@@ -720,3 +720,30 @@ The PDF conversion process now also works in non-Windows OS like Linux. When spe
 * In Table, merging Cells now also merges their Borders.
 * In Table of Contents, the “h”, “o” & “c” switches (“\h”, “\o”, “\c”) are now respected, which means that hyperlinks, Heading styles, as well as “Figure” & “Table” will now also be properly respected.  
 * In Table of Contents, the Paragraphs that use the “Caption” style will now be considered as valid headers & will thus be added as items in the Table of Contents.
+
+## <a id="Plus500"></a>v5.0.0 Plus Edition
+
+_Released to registered users of the Plus Edition on April 28, 2025._
+
+**20 bug fixes and improvements**
+
+* It is now possible to use Area Charts, Bubble Charts, Radar Charts, Scatter Charts, Spider Charts & Sunburst Charts.
+* The Document’s language is now preserved in the Document’s properties during the conversion to PDF process.
+* In PDF Conversion, external fonts with their “bold” and/or “italic” variants files are now supported when said files are provided.
+* In PDF Conversion, a NullRefException will no longer be raised during the conversion process when Tables are converted & split on 2 pages with only the Header Row fitting on the first page.
+* It is now possible to replace text with HTML inside of a Table’s paragraphs.
+* Nesting that does not adhere strictly to W3C specifications is now supported when inserting HTML content into a Document.
+* Block Elements located inside of an HTML list’s “li” items are now supported when inserting HTML content into a Document.
+* HTML tag elements that can be converted to MS OOXML elements are now supported.
+* In .NET 5 & above, colors are now applied properly when inserting HTML with some form of color formatting into a Document.
+* The Lists’ bullets are no longer converted to unknown symbols when a HTLM bulleted List is inserted into a Document.
+* A “Specified argument was out of the range of valid values” exception is no longer thrown when an entire paragraph is replaced with an HTML list.
+* A “System.ArgumentException: ‘Invalid hexadecimal color string. (Parameter ‘hexString’)‘” exception is no longer thrown when inserting HTML with hexadecimal colors into a Document.
+* The Series class is now abstract and cannot be instantiated directly; instead, classes derived from the various Chart types, like BarSeries, LineSeries, PieSeries should now be used.
+* The ExternalXml property of the Chart class is now marked as internal and is no longer accessible from outside the assembly.
+* The Xml property of the Chart class is now marked as internal and is no longer accessible from outside the assembly.
+* The ChapterNumberSeperator property found in the PageNumberType class has now been renamed to ChapterNumberSeparator.
+* In Paragraph, two new properties, called FootNotes and EndNotes, are now available to retrieve a Paragraph’s foot notes and end notes.
+* In Paragraph, a NullRefException is no longer raised when the Headers.Even or Footers.Even properties are null.
+* In Section, removing a Section containing Tables or Headers & Footers no longer throws exceptions once the removal process is finished.
+* Merging Documents containing no custom properties no longer raises an exception.
