@@ -808,7 +808,7 @@ _Released to registered users of the Plus Edition on December 8, 2025._
 * Using the InsertContent method to insert HTML content in a Document will now properly maintain the Paragraphs’ indentation.
 * An IndexOutOfRange exception will no longer be thrown when a string located at the end of a Paragraph is replaced with HTML.
 * The shorthand “Font” attribute is now handled correctly when HTML content is inserted into a Document.
-* Inline styles such as background-color & padding applied directly on <p> elements are now correctly parsed & rendered when HTML is inserted in the Document.
+* Inline styles such as background-color & padding applied directly on paragraph elements are now correctly parsed & rendered when HTML is inserted in the Document.
 * Converting a Document to PDF when said Document contains tables extending on multiple pages will no longer trigger a System.StackOverflowException.
 * The alignment and spacing issues that were happening when converting a Document to PDF have been fixed.
 * A “Parameter is not valid” ArgumentException will no longer be thrown when converting a Document containing external fonts to PDF.
