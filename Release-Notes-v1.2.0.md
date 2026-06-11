@@ -773,3 +773,46 @@ _Released to registered users of the Plus Edition on September 9, 2025._
 * In Document, a new method, called AddCustomProperties(), can now perform all files’ I/O & XML operations only once for the entire collection of properties, thus increasing efficiency for treating custom properties.
 * In Document, the AddCustomProperty() method was revised to offer improved performance for simple, single-property additions or updates, as well as give a massive performance boost when dealing with multiple properties.
 * In Document, Paragraph.DefaultLineRuleAuto is now reset whenever a new Document is created or loaded, which fixes problems that occur whenever two or more Documents are loaded.
+
+## <a id="Plus520"></a>v5.2.0 Plus Edition
+
+_Released to registered users of the Plus Edition on December 8, 2025._
+
+**37 bug fixes and improvements**
+* A new class, called Comment, allows to adjust various properties related to a Comment, such as its content, who added it & at what time, as well as if it has received any reactions or replies.
+* A new class, called Person, allows to determine various properties that will define the user that created, added a reply or reacted to a Comment.
+* A new class, called Reaction, allows to determine various properties that define how a user reacted to a Comment.
+* A new class, called WaterfallChart, can now be used to add Waterfall Charts into a Document.
+* A new class, called BoxWhiskerChart, can now be used to add Box Whisker Charts into a Document.
+* In CheckBox, a new property, named Title, can now be used to get or set the CheckBox’s title.
+* In CheckBox, a new property, named Tag, can now be used to get or set the tag’s value.
+* In Document, a new method, called AddComment, allows to add a Comment in the Document.
+* In Comment, a new method, called AddReply, can now be used to attach a reply to a specific Comment.
+* In Comment, a new method, called Delete, can now be used to delete a Comment attached to a specific Paragraph.
+* In Document, a new method, called SaveToTxt, can now be used to save a Document as a .txt file.
+* In Document, the ReplaceTextWithObject( ObjectReplaceTextOptions) method can now be used to replace the targeted text with a Checkbox.
+* In Document, it is now possible to insert or replace content with HTML without inserting said HTML’s metadata (Header) elements.
+* In DocX, the Load method can now be used to load .txt files.
+* In Paragraph, a new method, called InsertComment, allows to determine where a Comment will be added in the Document.
+* In Paragraph, a new method, called InsertCheckbox, can now be used to insert a Checkbox at a specific place in a Paragraph.
+* All visual layout elements, including cell spacing, padding, borders, background, vertical alignment, and structural layout attributes, are now supported when inserting an HTML table into a Document.
+* Shorthand CSS attributes, such as margin, padding, border, font, text-decoration, list-style, background and outline, are now fully supported when importing HTML into a Document.
+* In Document, replacing text with HTML will no longer create a re-entry issue.
+* In the HTML to Word conversion process, an error that caused the first line of content to be duplicated when a specific mix of paragraph and break tags (<p> and <br />) was encountered in the HTML content has been fixed
+* In the HTML to Word conversion process, tables that have a complex structure are now correctly parsed, thus making the applied visual styles render correctly too.
+* In the HTML to Word conversion process, bold formatting is now properly rendered in the final Document when said formatting is applied to text within an HTML table
+* In the HTML to Word conversion process, URLs will now be displayed correctly when hyperlink tags are parsed.
+* In the HTML to Word conversion process, lists will now render with the proper numbering & list levels configuration.
+* Border-related properties like border-top, border-bottom, border-left, border-right, border-width, border-style & border-color are now interpreted correctly when importing HTML tables.
+* The “System.ArgumentException (Type provided must be an Enum. (Parameter ‘TEnum’))” will no longer occur when parsing HTML content under the .NET 8 framework.
+* Using the InsertContent method to insert HTML content in a Document will now properly maintain the Paragraphs’ indentation.
+* An IndexOutOfRange exception will no longer be thrown when a string located at the end of a Paragraph is replaced with HTML.
+* The shorthand “Font” attribute is now handled correctly when HTML content is inserted into a Document.
+* Inline styles such as background-color & padding applied directly on <p> elements are now correctly parsed & rendered when HTML is inserted in the Document.
+* Converting a Document to PDF when said Document contains tables extending on multiple pages will no longer trigger a System.StackOverflowException.
+* The alignment and spacing issues that were happening when converting a Document to PDF have been fixed.
+* A “Parameter is not valid” ArgumentException will no longer be thrown when converting a Document containing external fonts to PDF.
+* Hyperlinks will no longer be split into multiple lines when converting a Document to PDF.
+* Content will no longer disappear when converting a Document to PDF.
+* Documents can now accept images in the .SVG format.
+* In Document, processing consecutive Paragraphs when some of them are empty will no longer trigger an “Index was out of range” exception & will now respect the Paragraph’s spacing and flow correctly.
