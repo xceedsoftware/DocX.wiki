@@ -798,7 +798,7 @@ _Released to registered users of the Plus Edition on December 8, 2025._
 * All visual layout elements, including cell spacing, padding, borders, background, vertical alignment, and structural layout attributes, are now supported when inserting an HTML table into a Document.
 * Shorthand CSS attributes, such as margin, padding, border, font, text-decoration, list-style, background and outline, are now fully supported when importing HTML into a Document.
 * In Document, replacing text with HTML will no longer create a re-entry issue.
-* In the HTML to Word conversion process, an error that caused the first line of content to be duplicated when a specific mix of paragraph and break tags (<p> and <br />) was encountered in the HTML content has been fixed
+* In the HTML to Word conversion process, an error that caused the first line of content to be duplicated when a specific mix of paragraph and break tags  was encountered in the HTML content has been fixed
 * In the HTML to Word conversion process, tables that have a complex structure are now correctly parsed, thus making the applied visual styles render correctly too.
 * In the HTML to Word conversion process, bold formatting is now properly rendered in the final Document when said formatting is applied to text within an HTML table
 * In the HTML to Word conversion process, URLs will now be displayed correctly when hyperlink tags are parsed.
