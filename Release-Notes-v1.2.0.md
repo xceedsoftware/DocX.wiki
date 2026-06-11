@@ -747,3 +747,29 @@ _Released to registered users of the Plus Edition on April 28, 2025._
 * In Paragraph, a NullRefException is no longer raised when the Headers.Even or Footers.Even properties are null.
 * In Section, removing a Section containing Tables or Headers & Footers no longer throws exceptions once the removal process is finished.
 * Merging Documents containing no custom properties no longer raises an exception.
+
+## <a id="Plus510"></a>v5.1.0 Plus Edition
+
+_Released to registered users of the Plus Edition on September 9, 2025._
+
+**19 bug fixes and improvements**
+
+* Surface3D Charts, Doughnut Charts, Pie of Pie Charts & Bar of Pie Charts can now be added to a Document.
+* The new ComboChart class can now be used to create a Chart that combines many types of Charts together.
+* Words can now detect when multiple types of Charts are inserted into a single Chart & now see those Charts as a ComboChart.
+* In Chart, Series can now have data labels to make the information clearer.
+* Data labels can now be displayed in Pie Charts.
+* In BaseSeries, a new property, called UsePrimaryAxis, now allows to determine if a Series is used as the Chart’s primary or secondary Axis.
+* SunburstChart nows inherits from BaseChart. This is a breaking change.
+* In Document, two new methods, called AddWatermark & RemoveWatermark, allow to respectively add or remove a Watermark.
+* Two new classes, called PictureWatermark & TextWatermark, allow to determine if a Watermark is either made up of a Picture or some pre-defined text.
+* In Xceed.Words.NET, a new method in the DocX class, called Split, can now be used to split a Document into a list of new Documents.
+* A new enumeration, called SplitCriteria, can now be used to decide if a Document is divided based on its headings or sections.
+* It is now possible to set the ListType to none when converting HTML documents to Words Documents.
+* In PDF Conversion, Paragraphs in the resulting PDF are now of the same height as in the original Document when the Exactly line spacing option is used.
+* In PDF Conversion, the Exactly line spacing option is now correctly applied in the resulting PDF when a Paragraph only contains an EOL (EndOfLine).
+* A System.ArgumentException is no longer thrown when processing HTML content containing underline (<u>) tags through the ReplaceTextWithHTML method.
+* In Chart, a new property, called ChartTitle, now allows to get or set a Chart’s title.
+* In Document, a new method, called AddCustomProperties(), can now perform all files’ I/O & XML operations only once for the entire collection of properties, thus increasing efficiency for treating custom properties.
+* In Document, the AddCustomProperty() method was revised to offer improved performance for simple, single-property additions or updates, as well as give a massive performance boost when dealing with multiple properties.
+* In Document, Paragraph.DefaultLineRuleAuto is now reset whenever a new Document is created or loaded, which fixes problems that occur whenever two or more Documents are loaded.
