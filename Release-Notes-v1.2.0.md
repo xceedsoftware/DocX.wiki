@@ -778,7 +778,7 @@ _Released to registered users of the Plus Edition on September 9, 2025._
 
 _Released to registered users of the Plus Edition on December 8, 2025._
 
-**37 bug fixes and improvements**
+**47 bug fixes and improvements**
 * A new class, called Comment, allows to adjust various properties related to a Comment, such as its content, who added it & at what time, as well as if it has received any reactions or replies.
 * A new class, called Person, allows to determine various properties that will define the user that created, added a reply or reacted to a Comment.
 * A new class, called Reaction, allows to determine various properties that define how a user reacted to a Comment.
@@ -816,3 +816,14 @@ _Released to registered users of the Plus Edition on December 8, 2025._
 * Content will no longer disappear when converting a Document to PDF.
 * Documents can now accept images in the .SVG format.
 * In Document, processing consecutive Paragraphs when some of them are empty will no longer trigger an “Index was out of range” exception & will now respect the Paragraph’s spacing and flow correctly.
+* In Cell, a new method, called Split, now allows to split Cells into multiple rows & columns.
+* Comments can now be hidden by setting their Resolved property to true.
+* In PDF Conversion, the conversion process no longer falls into an infinite loop if the Document being converted contains both wrapped objects & “continuous” section breaks.
+* In PDF Conversion, the default font is no longer automatically used during the conversion process.
+* In PDF Conversion, when there are multiple Tables, including wrapping Tables, to convert, they will now be split on 2 pages to avoid layout issues after the conversion.
+* In HTML Parser, support for optional closing tags has been implemented, which allows omitted end tags to be parsed without errors.
+* In HTML Parser, support for <img/> tags with base64 encoded image sources (src) has been added, which ensures that images are correctly processed and rendered during the HTML insertion process.
+* In HTML Parser, the handling of block elements, such as <div> & <p>, nested inside inline or block elements has been globally improved to ensure proper structure and rendering during the HTML to Word conversion.
+* In HTML Parser, a regression introduced in v5.2.25608 which made the ReplaceTextWithHTML feature fail to render text within a table’s cells during the HTML insertion process has been fixed.
+* In HTML Parser, the representation of Width and Height attributes for HTML tables, rows, and cells has been corrected to ensure that they are now accurately reflected in the resulting Word document.
+
