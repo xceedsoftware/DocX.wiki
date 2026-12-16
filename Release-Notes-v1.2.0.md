@@ -827,3 +827,45 @@ _Released to registered users of the Plus Edition on December 8, 2025._
 * In HTML Parser, a regression introduced in v5.2.25608 which made the ReplaceTextWithHTML feature fail to render text within a table’s cells during the HTML insertion process has been fixed.
 * In HTML Parser, the representation of Width and Height attributes for HTML tables, rows, and cells has been corrected to ensure that they are now accurately reflected in the resulting Word document.
 
+## <a id="Plus600"></a>v6.0.0 Plus Edition
+
+_Released to registered users of the Plus Edition on June 22, 2026._
+
+**15 bug fixes and improvements**
+* The DocX.Split(Document, SplitCriteria) method has been removed & replaced with a new overload that accepts the SplitOptions object, which is a breaking change.
+* It is now possible to convert a Document to standards-compliant HTML.
+* This version introduces the new ExtensionChart class, which inherits from BaseChart & delegates all methods & properties specific to charts of the Extension type.
+* It is now possible for DataLabels to display values as percentages directly within a Chart.
+* It is now possible to color each slice or DataPoint individually in Charts that use DataPoints.
+* The new AddSeries overload now makes it possible to combine multiple groupings in a single ComboChart.
+* The Value Axis can now be switched to a logarithmic scale.
+* It is now possible to insert hidden Table of Contents field markers via the new InsertTableOfContentsMarker method.
+* It is now possible to divide text into Columns in a Document.
+* It is now possible to add images using either a name or a stream, without needing to specify which type of image will be inserted.
+* It is now possible to try Xceed Words for .NET by visiting https://demo.xceed.com/words
+* The SkiaSharp.NativeAssets.Linux.NoDependencies is now included in the NuGet package for non-Windows and non-MacOs environments.
+* Adding & customizing gridlines in Charts is now possible.
+* It is now possible to draw LineSeries using straight segments instead of smooth curves.
+* The ListItemType enumeration has been expanded to allow styling lists in many more ways.
+
+## <a id="Plus610"></a>v6.1.0 Plus Edition
+
+_Released to registered users of the Plus Edition on September 14, 2026._
+
+**16 bug fixes and improvements**
+* In Convert to PDF, TextBoxes defined with the legacy VML syntax (w:pict) are now converted. Note: grouped shapes are flattened rather than overlaid, and shapes positioned in absolute relative to the text are placed after the text of their paragraph rather than being wrapped by it.
+* New property in document class can enable or disable TrackChange option for word document. ex: document.TrackChangesEnabled =true;
+* PDF Conversion — In Convert to PDF, the image of a signed signature line is now rendered, together with the signature line and the name of the signer. Note: On .NET 5 and above, SkiaSharp cannot decode metafiles, so the signature line placeholder is not drawn on that target, only the signature image is drawn.
+* PDF Conversion — In Convert to PDF, TextBoxes internal margins and the indentation of their paragraphs are preserved.
+* HTML Content — The Paragraph class now includes a new AddHtmlContent() method, allowing HTML content to be inserted within or appended to an existing paragraph, converting the markup to Words formatting.
+* PDF Conversion — In Convert to PDF, custom lists using a specific numbering, including levels with no number format, are now rendered with the same values as Word.
+* PDF Conversion — In Convert to PDF, GetPageCount() now returns the correct value for documents using full page images anchored over the text.
+* PDF Conversion — In Convert to PDF, the content of Tables that span multiple pages no longer gets cut off during the conversion process.
+* HTML Content — The HTML parser now supports MathML content. Mathematical formulas using the <math> element are converted when HTML content is inserted into a document.
+* HTML Parser — Inserting HTML content with a heading no longer throws an exception.
+* HTML Parser — Inserting HTML content that contains a base64-encoded image no longer throws an exception. The image is now decoded and added to the document.
+* HTML Parser (6.1) Tables in inserted HTML content now retain their styling, and symbol characters inside table cells are preserved.
+* HTML Parser (6.1)\nLists in inserted HTML content now maintain their original numbering type and indentation, including nested ordered lists that differ from their parent list’s numbering style.
+* Document — MathML content is now converted to native Word equations when importing HTML. Equations produced by MathJax – read from the data-mathml attribute – are inserted as editable OMML objects covering fractions, radicals, sub- and superscripts, n-ary operators, fenced expressions and matrices, in both paragraphs and table cells.
+*  PDF Conversion — Fixed an issue where using an external font during PDF conversion could cause a System.OverflowException.
+* Word document, bookmarks. When replacing a bookmark’s content, bookmark’s foot style were not preserve. Fixed
